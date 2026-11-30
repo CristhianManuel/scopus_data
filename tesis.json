@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T09:31:29.954Z",
+  "actualizado": "2026-11-30T22:53:06.321Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -574,6 +574,10 @@
       "handle": "20.500.12866/18976",
       "tesis": [
         {
+          "title": "Estrategia de aula invertida para el desarrollo de sesiones prácticas en el módulo de evaluación antropométrica en la formación universitaria de nutricionistas",
+          "handle": "20.500.12866/25313"
+        },
+        {
           "title": "Las competencias digitales en estudiantes universitarios del Perú en el periodo 2020-2025",
           "handle": "20.500.12866/25244"
         },
@@ -588,10 +592,6 @@
         {
           "title": "Diseño de una propuesta didáctica mediada por inteligencia artificial para el fortalecimiento de la expresión oral en inglés en estudiantes universitarios",
           "handle": "20.500.12866/25179"
-        },
-        {
-          "title": "Uso de simuladores clínicos de baja fidelidad en la formación de  habilidades de venopunción en  estudiantes de enfermería: análisis  documental (2020 - 2025)",
-          "handle": "20.500.12866/25170"
         }
       ]
     },
@@ -1060,6 +1060,10 @@
       "handle": "20.500.12866/18694",
       "tesis": [
         {
+          "title": "Rubro ocupacional relacionado a riesgo cardiovascular e hiperglicemia en trabajadores evaluados en una clínica ocupacional de Piura",
+          "handle": "20.500.12866/25310"
+        },
+        {
           "title": "Síntomas depresivos y su asociación con enfermedades crónicas en una comunidad adulta mayor altoandina en Ayacucho, Perú",
           "handle": "20.500.12866/25307"
         },
@@ -1074,10 +1078,6 @@
         {
           "title": "Determinación del menoscabo por enfermedades cardiovasculares de origen ocupacional",
           "handle": "20.500.12866/25240"
-        },
-        {
-          "title": "Respuesta patológica a la quimioterapia neoadyuvante  en mujeres menores de 35 años con cáncer de mama HER2 negativo",
-          "handle": "20.500.12866/25239"
         }
       ]
     },
@@ -1624,6 +1624,10 @@
       "handle": "20.500.12866/18888",
       "tesis": [
         {
+          "title": "Conocimiento sobre el virus del papiloma humano y conductas de riesgo en estudiantes de un colegio público, región Amazonas, 2025",
+          "handle": "20.500.12866/25312"
+        },
+        {
           "title": "Nivel de conocimiento y adherencia sobre la profilaxis pre exposición (PrEP) del usuario atendido/a en un centro de salud de Lima, 2025",
           "handle": "20.500.12866/25282"
         },
@@ -1638,10 +1642,6 @@
         {
           "title": "Intervención educativa en el conocimiento sobre la prevención del dengue en adultos en un centro de salud, Lima 2024",
           "handle": "20.500.12866/25175"
-        },
-        {
-          "title": "Factores de riesgo ocupacionales en trabajadores de limpieza pública de la Municipalidad Provincial de Tarma, después de la pandemia de la COVID-19",
-          "handle": "20.500.12866/25159"
         }
       ]
     },
@@ -1649,6 +1649,10 @@
       "clave": "enfermeria-titulo-de-segunda-especialidad-en-enfermeria",
       "handle": "20.500.12866/18624",
       "tesis": [
+        {
+          "title": "Efectividad de intervención educativa de enfermería en la mejora a la adherencia al tratamiento en usuarios adultos sometidos a trasplante cardiaco de un Instituto Nacional Cardiovascular 2026",
+          "handle": "20.500.12866/25311"
+        },
         {
           "title": "Calidad de atención de enfermería y satisfacción en pacientes oncológicos paliativos con tratamiento ambulatorio en un hospital de Concepción, 2026",
           "handle": "20.500.12866/25278"
@@ -1664,10 +1668,6 @@
         {
           "title": "Actividades de comunicación que realiza la enfermera  con la familia del paciente en las unidades de cuidados  intensivos de un hospital en Lima 2026",
           "handle": "20.500.12866/25185"
-        },
-        {
-          "title": "Percepción del cuidado centrado en la familia y la satisfacción de los padres en la unidad de cuidados intensivos neonatal de un hospital nivel III Lima 2026",
-          "handle": "20.500.12866/25184"
         }
       ]
     },
