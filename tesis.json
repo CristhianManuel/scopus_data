@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T11:18:34.904Z",
+  "actualizado": "2026-12-02T09:09:03.639Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -316,6 +316,10 @@
       "handle": "20.500.12866/18924",
       "tesis": [
         {
+          "title": "Asociación entre el síndrome antifosfolípido y eventos trombóticos cerebrales en adultos jóvenes",
+          "handle": "20.500.12866/25318"
+        },
+        {
           "title": "Respuesta neuroinflamatoria a Toxocara canis usando a la rata como modelo animal de toxocariasis",
           "handle": "20.500.12866/25204"
         },
@@ -330,10 +334,6 @@
         {
           "title": "Moléculas del cisticerco de Taenia solium y su rol en la modulación de la respuesta inmune del huésped: revisión sistemática",
           "handle": "20.500.12866/19965"
-        },
-        {
-          "title": "Evaluación del efecto de la temperatura de inactivación, extracción y fragmentación del ADNg de Mycobacterium tuberculosis en el secuenciamiento usando la tecnología Oxford Nanopore",
-          "handle": "20.500.12866/18047"
         }
       ]
     },
@@ -522,6 +522,10 @@
       "handle": "20.500.12866/18974",
       "tesis": [
         {
+          "title": "Propuesta de implementación del software NI Multisim para la enseñanza-aprendizaje en el curso de electrónica básica de la carrera de electricidad industrial en SENATI-Independencia, 2026",
+          "handle": "20.500.12866/25315"
+        },
+        {
           "title": "Metodología de aprendizaje basado en problemas para fortalecer el trabajo en equipo en los estudiantes del curso de neumática electroneumática del CFP Huancayo",
           "handle": "20.500.12866/25269"
         },
@@ -536,10 +540,6 @@
         {
           "title": "Elaboración de una placa de desarrollo para la enseñanza aprendizaje de sensores y actuadores basado en Arduino para el módulo formativo de Microcontroladores, Sistemas Embebidos e introducción a Industrias IOT en SENATI",
           "handle": "20.500.12866/25147"
-        },
-        {
-          "title": "Propuesta de programa para el desarrollo de emprendimientos de los estudiantes de SENATI La Libertad",
-          "handle": "20.500.12866/25113"
         }
       ]
     },
@@ -1060,6 +1060,10 @@
       "handle": "20.500.12866/18694",
       "tesis": [
         {
+          "title": "Perfil clínico y genético global de la ataxia espinocerebelosa tipo 10 (SCA10): una revisión sistemática",
+          "handle": "20.500.12866/25314"
+        },
+        {
           "title": "Rubro ocupacional relacionado a riesgo cardiovascular e hiperglicemia en trabajadores evaluados en una clínica ocupacional de Piura",
           "handle": "20.500.12866/25310"
         },
@@ -1074,10 +1078,6 @@
         {
           "title": "Plan de negocio para la implementación de «Trascender», servicio de recreación en comunidad mediante paseos full day para adultos mayores del distrito de Miraflores-Lima",
           "handle": "20.500.12866/25248"
-        },
-        {
-          "title": "Determinación del menoscabo por enfermedades cardiovasculares de origen ocupacional",
-          "handle": "20.500.12866/25240"
         }
       ]
     },
@@ -1334,6 +1334,10 @@
       "handle": "20.500.12866/18989",
       "tesis": [
         {
+          "title": "Creencias irracionales y actitudes alimentarias de riesgo en adolescentes del nivel de secundaria de un colegio privado del distrito de Ate, Lima",
+          "handle": "20.500.12866/25321"
+        },
+        {
           "title": "Eficacia de los programas cognitivo y/o conductuales en población infanto-juvenil con trastornos del neurodesarrollo: una revisión crítica",
           "handle": "20.500.12866/25305"
         },
@@ -1348,10 +1352,6 @@
         {
           "title": "Programas de conducta prosocial en escolares: una revisión crítica de literatura entre 2021-2026",
           "handle": "20.500.12866/25272"
-        },
-        {
-          "title": "Burnout y satisfacción laboral en personal de salud Latinoamericano: una revisión crítica de literatura de los últimos 10 años",
-          "handle": "20.500.12866/25242"
         }
       ]
     },
