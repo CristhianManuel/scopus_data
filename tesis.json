@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T09:45:34.067Z",
+  "actualizado": "2026-12-07T23:22:42.538Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -1008,6 +1008,10 @@
       "handle": "20.500.12866/18813",
       "tesis": [
         {
+          "title": "Incidencia de neuropatía periférica en personas con diabetes y pre-diabetes en una población semiurbana en Tumbes, Perú",
+          "handle": "20.500.12866/25329"
+        },
+        {
           "title": "Burnout syndrome and psychological workplace violence among peruvian physicians: a cross-sectional study",
           "handle": "20.500.12866/25280"
         },
@@ -1022,10 +1026,6 @@
         {
           "title": "Conocimiento y percepción sobre el enfoque actual de la obesidad en estudiantes de medicina de la Universidad Peruana Cayetano Heredia en el año 2026",
           "handle": "20.500.12866/24725"
-        },
-        {
-          "title": "Conocimientos y prácticas acerca del lavado de manos en madres de neonatos hospitalizados en unidades de cuidados neonatales en un hospital de tercer nivel en Lima, Perú",
-          "handle": "20.500.12866/24645"
         }
       ]
     },
@@ -1060,6 +1060,10 @@
       "handle": "20.500.12866/18694",
       "tesis": [
         {
+          "title": "Uso de malla de polipropileno en posición preperitoneal para la reparación de hernias estranguladas de la región inguinal con resección y anastomosis intestinal en adultos sometidos a cirugía de emergencia: una scoping review",
+          "handle": "20.500.12866/25330"
+        },
+        {
           "title": "Perfil clínico y genético global de la ataxia espinocerebelosa tipo 10 (SCA10): una revisión sistemática",
           "handle": "20.500.12866/25314"
         },
@@ -1074,10 +1078,6 @@
         {
           "title": "Trastornos musculoesqueléticos y su implicancia con los factores de riesgos disergonómicos en empresas de manufactura",
           "handle": "20.500.12866/25259"
-        },
-        {
-          "title": "Plan de negocio para la implementación de «Trascender», servicio de recreación en comunidad mediante paseos full day para adultos mayores del distrito de Miraflores-Lima",
-          "handle": "20.500.12866/25248"
         }
       ]
     },
@@ -1308,6 +1308,10 @@
       "handle": "20.500.12866/18904",
       "tesis": [
         {
+          "title": "Concentración de carbohidratos totales en bebidas no industrializadas de las loncheras escolares de estudiantes de primer y segundo grado de primaria de una institución educativa pública de Lima Metropolitana, 2025",
+          "handle": "20.500.12866/25324"
+        },
+        {
           "title": "Evaluación de los entornos alimentarios escolares alrededor de tres instituciones educativas en distritos de los niveles socioeconómicos A, C y E en Lima Metropolitana",
           "handle": "20.500.12866/25187"
         },
@@ -1322,10 +1326,6 @@
         {
           "title": "La preparación para la lactancia materna durante el control prenatal influye en la asociación entre la duración de la lactancia y la depresión posparto, ENDES 2023",
           "handle": "20.500.12866/25055"
-        },
-        {
-          "title": "Propuesta de estandarización de la planificación nutricional basada en la composición corporal en futbolistas profesionales.",
-          "handle": "20.500.12866/24913"
         }
       ]
     },
@@ -1650,24 +1650,24 @@
       "handle": "20.500.12866/18624",
       "tesis": [
         {
+          "title": "Fragilidad y calidad de vida en usuarios postinfarto agudo de miocardio que acuden a consulta externa de un instituto especializado en Lima, 2026",
+          "handle": "20.500.12866/25332"
+        },
+        {
+          "title": "Influencia del estrés laboral en la adherencia a protocolos quirúrgicos del personal de sala de operaciones de un hospital nacional de Lima, 2025",
+          "handle": "20.500.12866/25331"
+        },
+        {
+          "title": "Perfil sociodemográfico y conocimiento sobre riesgo laboral en los trabajadores de una empresa de construcción civil, Lima - 2025",
+          "handle": "20.500.12866/25327"
+        },
+        {
           "title": "Efectividad de intervención educativa de enfermería en la mejora a la adherencia al tratamiento en usuarios adultos sometidos a trasplante cardiaco de un Instituto Nacional Cardiovascular 2026",
           "handle": "20.500.12866/25311"
         },
         {
           "title": "Calidad de atención de enfermería y satisfacción en pacientes oncológicos paliativos con tratamiento ambulatorio en un hospital de Concepción, 2026",
           "handle": "20.500.12866/25278"
-        },
-        {
-          "title": "Percepción del paciente sobre el cuidado humanizado que brinda la enfermera en el servicio de emergencia de un hospital de Lima 2026",
-          "handle": "20.500.12866/25270"
-        },
-        {
-          "title": "Percepción de la imagen corporal y calidad de vida en la mujer mastectomizada en el Instituto Regional de Enfermedades Neoplásicas, Concepción - Junín, 2026",
-          "handle": "20.500.12866/25196"
-        },
-        {
-          "title": "Actividades de comunicación que realiza la enfermera  con la familia del paciente en las unidades de cuidados  intensivos de un hospital en Lima 2026",
-          "handle": "20.500.12866/25185"
         }
       ]
     },
@@ -1750,6 +1750,14 @@
       "handle": "20.500.12866/18667",
       "tesis": [
         {
+          "title": "Convexidad y concavidad de la sínfisis mandibular e inclinación del incisivo inferior en pacientes con relación esquelética clase III. Estudio tomográfico",
+          "handle": "20.500.12866/25333"
+        },
+        {
+          "title": "Dimensiones de arcos dentarios en niños de 3 a 10 años en el Centro Dental Docente de la Universidad Peruana Cayetano Heredia 2017-2024 estudio odontométrico digital",
+          "handle": "20.500.12866/25328"
+        },
+        {
           "title": "Capacidad de conformación y centrado de un instrumento reciprocante activado a través de un nuevo movimiento adaptativo",
           "handle": "20.500.12866/25308"
         },
@@ -1760,14 +1768,6 @@
         {
           "title": "Nivel de conocimiento sobre el cigarrillo electrónico y sus efectos en la salud general y periodontal en estudiantes de la segunda especialidad de estomatología de la Universidad Peruana Cayetano Heredia 2025",
           "handle": "20.500.12866/25253"
-        },
-        {
-          "title": "Características tomográficas de los odontomas compuestos diagnosticados en la Facultad de Estomatología de la Universidad Peruana Cayetano Heredia. Periodo 2021-2025",
-          "handle": "20.500.12866/25250"
-        },
-        {
-          "title": "Frecuencia de los signos radiográficos para determinar la relación entre los terceros molares mandibulares y el conducto dentario inferior en radiografías panorámicas digitales en el Servicio de Radiología Bucal del Hospital Militar Central Lima 2022",
-          "handle": "20.500.12866/25243"
         }
       ]
     },
