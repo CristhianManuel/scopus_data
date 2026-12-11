@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T07:58:06.135Z",
+  "actualizado": "2026-12-11T01:15:52.731Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -264,6 +264,10 @@
       "handle": "20.500.12866/18900",
       "tesis": [
         {
+          "title": "Evaluación in vitro de la proteína Rv2102 como metalochaperona  para la reactivación de la pirazinamidasa de Mycobacterium tuberculosis",
+          "handle": "20.500.12866/25339"
+        },
+        {
           "title": "Evaluación de sustratos agroindustriales y tratamientos de acondicionamiento sobre la colonización, estabilidad sanitaria y productividad de Pleurotus ostreatus en Cocachimba, Amazonas",
           "handle": "20.500.12866/25257"
         },
@@ -278,10 +282,6 @@
         {
           "title": "Comparación de índices Bióticos de Calidad de Aguas y metabolismo de Macroinvertebrados Bentónicos de diferentes altitudes en el Río Rímac",
           "handle": "20.500.12866/25169"
-        },
-        {
-          "title": "Dinámica esencial y canalización estructural inducida en las variantes de SARS-CoV-2",
-          "handle": "20.500.12866/25163"
         }
       ]
     },
@@ -832,6 +832,10 @@
       "handle": "20.500.12866/18902",
       "tesis": [
         {
+          "title": "Propuesta para implementación de un sistema de Buenas Prácticas de Manufactura para asegurar el cumplimiento de la Decisión 721 en la línea de jabones de la empresa Agropecuaria Rossel, Ucayali 2026",
+          "handle": "20.500.12866/25340"
+        },
+        {
           "title": "Perfil de compuestos fenólicos por UPLC-HRMS y capacidad antioxidante por el método DPPH de muestras de miel de abeja (Apis mellifera) provenientes de Ferreñafe y Morropón",
           "handle": "20.500.12866/25287"
         },
@@ -846,10 +850,6 @@
         {
           "title": "Influencia de la historia previa del consumo de alcohol y tabaco sobre el éxito de la terapia primaria y las alteraciones de genes conductores en adenocarcinoma ductal pancreático",
           "handle": "20.500.12866/25201"
-        },
-        {
-          "title": "Desarrollo de una herramienta orientada a optimizar la atención farmacéutica en pacientes ambulatorios de una farmacia magistral con preparados a base de cannabidiol (CBD) y tetrahidrocannabinol (THC)",
-          "handle": "20.500.12866/25085"
         }
       ]
     },
@@ -1334,6 +1334,10 @@
       "handle": "20.500.12866/18989",
       "tesis": [
         {
+          "title": "Clima escolar y bienestar psicológico en estudiantes de 4to y 5to de secundaria de una institución pública del distrito de San Juan de Miraflores",
+          "handle": "20.500.12866/25338"
+        },
+        {
           "title": "Creencias irracionales y actitudes alimentarias de riesgo en adolescentes del nivel de secundaria de un colegio privado del distrito de Ate, Lima",
           "handle": "20.500.12866/25321"
         },
@@ -1348,10 +1352,6 @@
         {
           "title": "Clima organizacional y satisfacción laboral en docentes de Latinoamérica: una revisión crítica de literatura",
           "handle": "20.500.12866/25281"
-        },
-        {
-          "title": "Programas de conducta prosocial en escolares: una revisión crítica de literatura entre 2021-2026",
-          "handle": "20.500.12866/25272"
         }
       ]
     },
@@ -1650,6 +1650,10 @@
       "handle": "20.500.12866/18624",
       "tesis": [
         {
+          "title": "Adherencia al tratamiento inmunosupresor del usuario trasplantado cardiaco y la carga del cuidador principal en un instituto nacional cardiovascular en Lima 2026",
+          "handle": "20.500.12866/25337"
+        },
+        {
           "title": "Fragilidad y calidad de vida en usuarios postinfarto agudo de miocardio que acuden a consulta externa de un instituto especializado en Lima, 2026",
           "handle": "20.500.12866/25332"
         },
@@ -1664,10 +1668,6 @@
         {
           "title": "Efectividad de intervención educativa de enfermería en la mejora a la adherencia al tratamiento en usuarios adultos sometidos a trasplante cardiaco de un Instituto Nacional Cardiovascular 2026",
           "handle": "20.500.12866/25311"
-        },
-        {
-          "title": "Calidad de atención de enfermería y satisfacción en pacientes oncológicos paliativos con tratamiento ambulatorio en un hospital de Concepción, 2026",
-          "handle": "20.500.12866/25278"
         }
       ]
     },
