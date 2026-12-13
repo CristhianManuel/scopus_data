@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T01:15:52.731Z",
+  "actualizado": "2026-12-13T00:19:50.387Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -264,6 +264,10 @@
       "handle": "20.500.12866/18900",
       "tesis": [
         {
+          "title": "Miocene to present turnover of mollusk assemblages: insights into coastal-marine ecosystem evolution along the Peruvian Margin",
+          "handle": "20.500.12866/25352"
+        },
+        {
           "title": "Evaluación in vitro de la proteína Rv2102 como metalochaperona  para la reactivación de la pirazinamidasa de Mycobacterium tuberculosis",
           "handle": "20.500.12866/25339"
         },
@@ -278,10 +282,6 @@
         {
           "title": "Desarrollo y validación de Marcadores genéticos Microsatélites de Alpacas (Vicugna pacos) conservados en rumiantes domésticos",
           "handle": "20.500.12866/25215"
-        },
-        {
-          "title": "Comparación de índices Bióticos de Calidad de Aguas y metabolismo de Macroinvertebrados Bentónicos de diferentes altitudes en el Río Rímac",
-          "handle": "20.500.12866/25169"
         }
       ]
     },
@@ -522,6 +522,10 @@
       "handle": "20.500.12866/18974",
       "tesis": [
         {
+          "title": "Propuesta de un programa desarrollo de competencias de empleabilidad de los estudiantes de Administración Industrial, 2025",
+          "handle": "20.500.12866/25350"
+        },
+        {
           "title": "Propuesta de implementación del software NI Multisim para la enseñanza-aprendizaje en el curso de electrónica básica de la carrera de electricidad industrial en SENATI-Independencia, 2026",
           "handle": "20.500.12866/25315"
         },
@@ -536,10 +540,6 @@
         {
           "title": "Propuesta de una guía de aprendizaje para el curso Calidad Total en el Centro de Formación Profesional SENATI Chimbote, 2025.",
           "handle": "20.500.12866/25186"
-        },
-        {
-          "title": "Elaboración de una placa de desarrollo para la enseñanza aprendizaje de sensores y actuadores basado en Arduino para el módulo formativo de Microcontroladores, Sistemas Embebidos e introducción a Industrias IOT en SENATI",
-          "handle": "20.500.12866/25147"
         }
       ]
     },
@@ -1112,6 +1112,14 @@
       "handle": "20.500.12866/18934",
       "tesis": [
         {
+          "title": "Frecuencia y características clínico-patológicos de casos presuntivos de Mycoplasma spp. en gatos domésticos atendidos en una Clínica Veterinaria de Lima - Norte durante el año 2023 - 2024",
+          "handle": "20.500.12866/25346"
+        },
+        {
+          "title": "Indicadores demográficos de canes (Canis familiaris) y felinos (Felis catus) con propietario en el distrito de Surco, Lima-Perú, 2026",
+          "handle": "20.500.12866/25344"
+        },
+        {
           "title": "Características hematológicas y demográficas en perros y gatos domésticos diagnosticados con agentes hemotrópicos registrados en una clínica veterinaria de Carabayllo durante el 2021 -2023",
           "handle": "20.500.12866/25251"
         },
@@ -1122,14 +1130,6 @@
         {
           "title": "Características demográficas y casuística de enfermedades diagnosticadas de pacientes felinos (Felis catus) atendidos en un centro veterinario del distrito de Santiago de Surco, Lima-Perú, periodo 2022-2024",
           "handle": "20.500.12866/25211"
-        },
-        {
-          "title": "Evaluación de la adición de aceites comerciales de moringa y de sacha inchi como alternativas antibacterianas a los dilutores de semen ovino refrigerado",
-          "handle": "20.500.12866/25181"
-        },
-        {
-          "title": "Disponibilidad de servicios básicos en zonas endémicas a cisticercosis porcina según la Encuesta Nacional de Programas Presupuestales 2023",
-          "handle": "20.500.12866/25143"
         }
       ]
     },
@@ -1308,6 +1308,10 @@
       "handle": "20.500.12866/18904",
       "tesis": [
         {
+          "title": "Gestión de servicios de asesoría nutricional en emprendimientos de bienestar: análisis de la experiencia de LIFETREE",
+          "handle": "20.500.12866/25345"
+        },
+        {
           "title": "Concentración de carbohidratos totales en bebidas no industrializadas de las loncheras escolares de estudiantes de primer y segundo grado de primaria de una institución educativa pública de Lima Metropolitana, 2025",
           "handle": "20.500.12866/25324"
         },
@@ -1322,10 +1326,6 @@
         {
           "title": "Suplementación con el extracto hidroalcohólico de maca negra (Lepidium meyenii) y evaluación de los cambios en marcadores bioquímicos metabólicos asociados al desarrollo de Diabetes mellitus tipo 2 (DM2) en un modelo de ratas machos Rattus norvegicus inducidos a sobrecarga de hierro",
           "handle": "20.500.12866/25104"
-        },
-        {
-          "title": "La preparación para la lactancia materna durante el control prenatal influye en la asociación entre la duración de la lactancia y la depresión posparto, ENDES 2023",
-          "handle": "20.500.12866/25055"
         }
       ]
     },
@@ -1333,6 +1333,10 @@
       "clave": "psicologia-titulo-profesional-de-psicologia",
       "handle": "20.500.12866/18989",
       "tesis": [
+        {
+          "title": "Funcionalidad familiar e inteligencia emocional en estudiantes de secundaria de una institución educativa de Lima Metropolitana",
+          "handle": "20.500.12866/25342"
+        },
         {
           "title": "Clima escolar y bienestar psicológico en estudiantes de 4to y 5to de secundaria de una institución pública del distrito de San Juan de Miraflores",
           "handle": "20.500.12866/25338"
@@ -1348,10 +1352,6 @@
         {
           "title": "Inteligencia emocional y estrés por aculturación en adultos jóvenes peruanos migrantes en España",
           "handle": "20.500.12866/25283"
-        },
-        {
-          "title": "Clima organizacional y satisfacción laboral en docentes de Latinoamérica: una revisión crítica de literatura",
-          "handle": "20.500.12866/25281"
         }
       ]
     },
@@ -1510,6 +1510,10 @@
       "handle": "20.500.12866/18756",
       "tesis": [
         {
+          "title": "Factores que influyen en la captación del 99mTc-MIBI en la localización y detección de sospecha de adenomas paratiroideos utilizando SPECT o SPECT/CT: una revisión de alcance",
+          "handle": "20.500.12866/25353"
+        },
+        {
           "title": "Factores asociados a la exposición ocupacional por radiación ionizante en tecnólogos médicos en radiología en procedimientos de radiología intervencionista: una revisión de alcance",
           "handle": "20.500.12866/25291"
         },
@@ -1524,10 +1528,6 @@
         {
           "title": "Impacto de la baja dosis en tomografía computarizada en la mejora del cribado de cáncer pulmonar: una revisión de alcance",
           "handle": "20.500.12866/24872"
-        },
-        {
-          "title": "Utilidad de la inteligencia artificial en la mejora del diagnóstico de enfisema pulmonar por tomografía computarizada de baja dosis: una revisión de alcance",
-          "handle": "20.500.12866/24713"
         }
       ]
     },
@@ -1624,6 +1624,10 @@
       "handle": "20.500.12866/18888",
       "tesis": [
         {
+          "title": "Factores socioculturales, actitudes y conocimientos sobre el uso de la píldora del día siguiente en estudiantes de pregrado de una universidad privada, Lima-2025",
+          "handle": "20.500.12866/25358"
+        },
+        {
           "title": "Conocimiento sobre el virus del papiloma humano y conductas de riesgo en estudiantes de un colegio público, región Amazonas, 2025",
           "handle": "20.500.12866/25312"
         },
@@ -1638,10 +1642,6 @@
         {
           "title": "Estrés y las estrategias de afrontamiento de los cuidadores primarios de niños con autismo en un Centro de Educación Básica Especial de Chorrillos-2025",
           "handle": "20.500.12866/25234"
-        },
-        {
-          "title": "Intervención educativa en el conocimiento sobre la prevención del dengue en adultos en un centro de salud, Lima 2024",
-          "handle": "20.500.12866/25175"
         }
       ]
     },
@@ -1650,24 +1650,24 @@
       "handle": "20.500.12866/18624",
       "tesis": [
         {
+          "title": "Efectividad de la visita pre quirúrgica de enfermería en la disminución de la ansiedad del paciente quirúrgico",
+          "handle": "20.500.12866/25356"
+        },
+        {
+          "title": "Conocimiento y prácticas especializadas en enfermería en el manejo de complicaciones del trasplante autólogo hematopoyético en un hospital de Lima",
+          "handle": "20.500.12866/25351"
+        },
+        {
+          "title": "Nivel de conocimiento sobre el método mamá canguro en madres de prematuros atendidos en la unidad de cuidados intensivos neonatales en un hospital de Junín 2026",
+          "handle": "20.500.12866/25349"
+        },
+        {
+          "title": "Nivel de incertidumbre frente a la enfermedad en familiares de pacientes hospitalizados en la UCI de un hospital nacional",
+          "handle": "20.500.12866/25347"
+        },
+        {
           "title": "Adherencia al tratamiento inmunosupresor del usuario trasplantado cardiaco y la carga del cuidador principal en un instituto nacional cardiovascular en Lima 2026",
           "handle": "20.500.12866/25337"
-        },
-        {
-          "title": "Fragilidad y calidad de vida en usuarios postinfarto agudo de miocardio que acuden a consulta externa de un instituto especializado en Lima, 2026",
-          "handle": "20.500.12866/25332"
-        },
-        {
-          "title": "Influencia del estrés laboral en la adherencia a protocolos quirúrgicos del personal de sala de operaciones de un hospital nacional de Lima, 2025",
-          "handle": "20.500.12866/25331"
-        },
-        {
-          "title": "Perfil sociodemográfico y conocimiento sobre riesgo laboral en los trabajadores de una empresa de construcción civil, Lima - 2025",
-          "handle": "20.500.12866/25327"
-        },
-        {
-          "title": "Efectividad de intervención educativa de enfermería en la mejora a la adherencia al tratamiento en usuarios adultos sometidos a trasplante cardiaco de un Instituto Nacional Cardiovascular 2026",
-          "handle": "20.500.12866/25311"
         }
       ]
     },
@@ -1724,6 +1724,10 @@
       "handle": "20.500.12866/18889",
       "tesis": [
         {
+          "title": "Frecuencia de dientes supernumerarios en radiografías panorámicas del servicio de radiología bucal y maxilofacial de la clínica dental docente de la Universidad Peruana Cayetano Heredia en el año 2023",
+          "handle": "20.500.12866/25359"
+        },
+        {
           "title": "Nivel de motivación académica en estudiantes de pregrado de Odontología de una universidad peruana, 2026",
           "handle": "20.500.12866/25306"
         },
@@ -1738,10 +1742,6 @@
         {
           "title": "Asociación entre la concentración de flúor en la pasta dental utilizada por niños peruanos y el nivel educativo del jefe del hogar, 2024",
           "handle": "20.500.12866/24947"
-        },
-        {
-          "title": "Revisión sistemática de la evolución de los escáneres intraorales",
-          "handle": "20.500.12866/24841"
         }
       ]
     },
@@ -1749,6 +1749,10 @@
       "clave": "estomatologia-titulo-de-segunda-especialidad-en-estomatologia",
       "handle": "20.500.12866/18667",
       "tesis": [
+        {
+          "title": "Conocimientos, prácticas y actitudes sobre caries de la primera infancia en pediatras y médicos de otras especialidades del Instituto Nacional de Salud del Niño-Breña",
+          "handle": "20.500.12866/25357"
+        },
         {
           "title": "Convexidad y concavidad de la sínfisis mandibular e inclinación del incisivo inferior en pacientes con relación esquelética clase III. Estudio tomográfico",
           "handle": "20.500.12866/25333"
@@ -1764,10 +1768,6 @@
         {
           "title": "Efecto antimicrobiano del aceite de Cocos nucifera frente a dos micro-organismos endodónticos",
           "handle": "20.500.12866/25290"
-        },
-        {
-          "title": "Nivel de conocimiento sobre el cigarrillo electrónico y sus efectos en la salud general y periodontal en estudiantes de la segunda especialidad de estomatología de la Universidad Peruana Cayetano Heredia 2025",
-          "handle": "20.500.12866/25253"
         }
       ]
     },
