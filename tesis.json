@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T04:37:56.526Z",
+  "actualizado": "2026-12-14T21:33:29.260Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -1008,6 +1008,10 @@
       "handle": "20.500.12866/18813",
       "tesis": [
         {
+          "title": "Impacto del uso de grupos Balint en personal médico: una revisión de alcance",
+          "handle": "20.500.12866/25367"
+        },
+        {
           "title": "Incidencia de neuropatía periférica en personas con diabetes y pre-diabetes en una población semiurbana en Tumbes, Perú",
           "handle": "20.500.12866/25329"
         },
@@ -1022,10 +1026,6 @@
         {
           "title": "Aceptabilidad de la terapia directamente observada por video en personas afectadas por tuberculosis pulmonar en Lima Metropolitana",
           "handle": "20.500.12866/25059"
-        },
-        {
-          "title": "Conocimiento y percepción sobre el enfoque actual de la obesidad en estudiantes de medicina de la Universidad Peruana Cayetano Heredia en el año 2026",
-          "handle": "20.500.12866/24725"
         }
       ]
     },
@@ -1624,6 +1624,10 @@
       "handle": "20.500.12866/18888",
       "tesis": [
         {
+          "title": "Efectividad de una intervención educativa de enfermería sobre el nivel de conocimiento en prevención de trastornos de la conducta alimentaria en estudiantes de secundaria de una institución educativa privada, 2025",
+          "handle": "20.500.12866/25366"
+        },
+        {
           "title": "Factores socioculturales, actitudes y conocimientos sobre el uso de la píldora del día siguiente en estudiantes de pregrado de una universidad privada, Lima-2025",
           "handle": "20.500.12866/25358"
         },
@@ -1638,10 +1642,6 @@
         {
           "title": "Efectividad de una intervención educativa en el nivel de conocimiento sobre medidas preventivas de crisis asmáticas en cuidadores primarios de niños menores de 5 años en un Centro de Salud del Callao, 2026",
           "handle": "20.500.12866/25271"
-        },
-        {
-          "title": "Estrés y las estrategias de afrontamiento de los cuidadores primarios de niños con autismo en un Centro de Educación Básica Especial de Chorrillos-2025",
-          "handle": "20.500.12866/25234"
         }
       ]
     },
@@ -1650,24 +1650,24 @@
       "handle": "20.500.12866/18624",
       "tesis": [
         {
+          "title": "Sobrecarga laboral en enfermeras que laboran en la unidad de cuidados intensivos de un hospital de Minsa, Lima 2025",
+          "handle": "20.500.12866/25365"
+        },
+        {
+          "title": "Conocimientos y cuidados de enfermería en la prevención y tratamiento de lesiones por presión en pacientes en posición prona hospitalizados en UCI de un hospital de MINSA 2026",
+          "handle": "20.500.12866/25364"
+        },
+        {
+          "title": "Conocimiento y práctica del profesional de enfermería sobre las medidas de bioseguridad en centro quirúrgico, Ica - 2025",
+          "handle": "20.500.12866/25362"
+        },
+        {
+          "title": "Participación del profesional en enfermería en gestión de riesgos de desastres en servicio de emergencias en un hospital nivel III, 2026",
+          "handle": "20.500.12866/25361"
+        },
+        {
           "title": "Efectividad de la visita pre quirúrgica de enfermería en la disminución de la ansiedad del paciente quirúrgico",
           "handle": "20.500.12866/25356"
-        },
-        {
-          "title": "Conocimiento y prácticas especializadas en enfermería en el manejo de complicaciones del trasplante autólogo hematopoyético en un hospital de Lima",
-          "handle": "20.500.12866/25351"
-        },
-        {
-          "title": "Nivel de conocimiento sobre el método mamá canguro en madres de prematuros atendidos en la unidad de cuidados intensivos neonatales en un hospital de Junín 2026",
-          "handle": "20.500.12866/25349"
-        },
-        {
-          "title": "Nivel de incertidumbre frente a la enfermedad en familiares de pacientes hospitalizados en la UCI de un hospital nacional",
-          "handle": "20.500.12866/25347"
-        },
-        {
-          "title": "Adherencia al tratamiento inmunosupresor del usuario trasplantado cardiaco y la carga del cuidador principal en un instituto nacional cardiovascular en Lima 2026",
-          "handle": "20.500.12866/25337"
         }
       ]
     },
