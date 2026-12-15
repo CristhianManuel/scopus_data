@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T21:33:29.260Z",
+  "actualizado": "2026-12-15T15:40:42.207Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -1060,6 +1060,10 @@
       "handle": "20.500.12866/18694",
       "tesis": [
         {
+          "title": "Sesgo de publicación en investigaciones en diabetología a partir de los resúmenes presentados en el Congreso de la Asociación Americana de Diabetes: estudio de cohorte retrospectivo",
+          "handle": "20.500.12866/25368"
+        },
+        {
           "title": "Uso de malla de polipropileno en posición preperitoneal para la reparación de hernias estranguladas de la región inguinal con resección y anastomosis intestinal en adultos sometidos a cirugía de emergencia: una scoping review",
           "handle": "20.500.12866/25330"
         },
@@ -1074,10 +1078,6 @@
         {
           "title": "Síntomas depresivos y su asociación con enfermedades crónicas en una comunidad adulta mayor altoandina en Ayacucho, Perú",
           "handle": "20.500.12866/25307"
-        },
-        {
-          "title": "Trastornos musculoesqueléticos y su implicancia con los factores de riesgos disergonómicos en empresas de manufactura",
-          "handle": "20.500.12866/25259"
         }
       ]
     },
@@ -1650,6 +1650,10 @@
       "handle": "20.500.12866/18624",
       "tesis": [
         {
+          "title": "Validación de una guía de cuidado de enfermería a una persona con shock hipovolémico en el servicio de emergencia de un hospital público 2026",
+          "handle": "20.500.12866/25369"
+        },
+        {
           "title": "Sobrecarga laboral en enfermeras que laboran en la unidad de cuidados intensivos de un hospital de Minsa, Lima 2025",
           "handle": "20.500.12866/25365"
         },
@@ -1664,10 +1668,6 @@
         {
           "title": "Participación del profesional en enfermería en gestión de riesgos de desastres en servicio de emergencias en un hospital nivel III, 2026",
           "handle": "20.500.12866/25361"
-        },
-        {
-          "title": "Efectividad de la visita pre quirúrgica de enfermería en la disminución de la ansiedad del paciente quirúrgico",
-          "handle": "20.500.12866/25356"
         }
       ]
     },
