@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T15:40:42.207Z",
+  "actualizado": "2026-12-16T07:29:46.694Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -1750,6 +1750,10 @@
       "handle": "20.500.12866/18667",
       "tesis": [
         {
+          "title": "Uso de los expansores tisulares en el aumento vertical y horizontal del reborde alveolar. Una revisión sistemática",
+          "handle": "20.500.12866/25371"
+        },
+        {
           "title": "Conocimientos, prácticas y actitudes sobre caries de la primera infancia en pediatras y médicos de otras especialidades del Instituto Nacional de Salud del Niño-Breña",
           "handle": "20.500.12866/25357"
         },
@@ -1764,10 +1768,6 @@
         {
           "title": "Capacidad de conformación y centrado de un instrumento reciprocante activado a través de un nuevo movimiento adaptativo",
           "handle": "20.500.12866/25308"
-        },
-        {
-          "title": "Efecto antimicrobiano del aceite de Cocos nucifera frente a dos micro-organismos endodónticos",
-          "handle": "20.500.12866/25290"
         }
       ]
     },
