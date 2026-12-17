@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:51:36.704Z",
+  "actualizado": "2026-12-17T18:09:03.438Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -1034,6 +1034,10 @@
       "handle": "20.500.12866/18771",
       "tesis": [
         {
+          "title": "Diagnóstico y manejo del lactante febril sin foco de 29 a 60 días de edad en el Hospital Nacional Cayetano Heredia, 2026",
+          "handle": "20.500.12866/25376"
+        },
+        {
           "title": "Determinar la duración del uso de antibióticos en recién nacidos con sospecha de sepsis temprana con hemocultivo negativo en una Unidad de Cuidados Intensivos de un hospital general",
           "handle": "20.500.12866/7872"
         },
@@ -1048,10 +1052,6 @@
         {
           "title": "Incidencia y factores de riesgo para compromiso parametral en cáncer de cérvix estadio FIGO Ib-1 tratadas de histerectomía radical en el INEN, en el período setiembre 2007 - agosto 2012",
           "handle": "20.500.12866/6304"
-        },
-        {
-          "title": "Factores asociados a ideación suicida en adolescentes con trastorno depresivo mayor",
-          "handle": "20.500.12866/6186"
         }
       ]
     },
@@ -1624,6 +1624,10 @@
       "handle": "20.500.12866/18888",
       "tesis": [
         {
+          "title": "Percepción y uso de cigarrillos electrónicos en estudiantes de comunicación de una universidad privada de Lima, 2024",
+          "handle": "20.500.12866/25375"
+        },
+        {
           "title": "Efectividad de una intervención educativa de enfermería sobre el nivel de conocimiento en prevención de trastornos de la conducta alimentaria en estudiantes de secundaria de una institución educativa privada, 2025",
           "handle": "20.500.12866/25366"
         },
@@ -1638,10 +1642,6 @@
         {
           "title": "Nivel de conocimiento y adherencia sobre la profilaxis pre exposición (PrEP) del usuario atendido/a en un centro de salud de Lima, 2025",
           "handle": "20.500.12866/25282"
-        },
-        {
-          "title": "Efectividad de una intervención educativa en el nivel de conocimiento sobre medidas preventivas de crisis asmáticas en cuidadores primarios de niños menores de 5 años en un Centro de Salud del Callao, 2026",
-          "handle": "20.500.12866/25271"
         }
       ]
     },
