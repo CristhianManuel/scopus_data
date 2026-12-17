@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T18:16:14.968Z",
+  "actualizado": "2026-12-17T00:16:32.935Z",
   "colecciones": [
     {
       "clave": "administracion-maestria-en-comportamiento-organizacional-con-mencion-en-gestion-de-recursos-humanos",
@@ -832,6 +832,10 @@
       "handle": "20.500.12866/18902",
       "tesis": [
         {
+          "title": "Caracterización de la evidencia científica sobre dolor crónico en la población peruana: scoping review de 2010 a 2023",
+          "handle": "20.500.12866/25374"
+        },
+        {
           "title": "Propuesta para implementación de un sistema de Buenas Prácticas de Manufactura para asegurar el cumplimiento de la Decisión 721 en la línea de jabones de la empresa Agropecuaria Rossel, Ucayali 2026",
           "handle": "20.500.12866/25340"
         },
@@ -846,10 +850,6 @@
         {
           "title": "Evaluación del riesgo para la salud humana por presencia de mercurio, cadmio y plomo en jurel (Trachurus Murphyi) y bonito (Sarda Chiliensis Chiliensis) comercializados en los terminales pesqueros de Ventanilla y Villa María del Triunfo, Lima - Perú",
           "handle": "20.500.12866/25202"
-        },
-        {
-          "title": "Influencia de la historia previa del consumo de alcohol y tabaco sobre el éxito de la terapia primaria y las alteraciones de genes conductores en adenocarcinoma ductal pancreático",
-          "handle": "20.500.12866/25201"
         }
       ]
     },
